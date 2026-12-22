@@ -110,12 +110,11 @@ body {
 		</div>
 
 		<script>
-// GitHub Pages: serve o wasm gzipado e descompacta no navegador.
 (function(){const f=window.fetch;window.fetch=async function(u,o){const url=typeof u==='string'?u:(u&&u.url)||'';if(url.endsWith('.wasm')){const r=await f(url+'.gz',o);if(r.ok&&window.DecompressionStream){const ds=new DecompressionStream('gzip');return new Response(r.body.pipeThrough(ds),{headers:{'Content-Type':'application/wasm'}});}return r;}return f(u,o);};})();
 </script>
 <script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":111252,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":161684,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
